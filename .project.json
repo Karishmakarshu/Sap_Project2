@@ -1,0 +1,54 @@
+{
+	"Credential": "cf",
+	"Template": {
+		"Id": "@ext-mdkvsc-npm-dev/generator-mdk",
+		"Name": "Base",
+		"Version": "0.0.1"
+	},
+	"CF": {
+		"Target": "https://api.cf.eu10-005.hana.ondemand.com",
+		"Organization": "1547a794-9851-4ebf-9513-1a915aa4cb28",
+		"Space": "f5a71aeb-0d9a-497b-beb6-b29df1944cb3",
+		"Deploy": {
+			"Description": "",
+			"WebClient": {
+				"Runtime": "",
+				"URL": ""
+			},
+			"Destination": [
+				{
+					"CF": "",
+					"MDK": "com.sap.edm.sampleservice.v4",
+					"URL": ""
+				}
+			]
+		}
+	},
+	"MobileService": {
+		"Type": "standard",
+		"AdminAPI": "https://mobile-service-cockpit-api.cfapps.eu10.hana.ondemand.com/cockpit/v1/org/1547a794-9851-4ebf-9513-1a915aa4cb28/space/f5a71aeb-0d9a-497b-beb6-b29df1944cb3",
+		"AppId": "com.ods.training.group3",
+		"Destination": [
+			"com.sap.edm.sampleservice.v4",
+			"swagger_petstore"
+		]
+	},
+	"Onboarding": {
+		"Schema": "sapmobilesvcs",
+		"TimeZone": "UTC",
+		"URL": "sapmobilesvcs://?AppId=com.ods.training.group3&ClientId=481e7942-55e6-4990-8394-07ffa8e032af&SapCloudPlatformEndpoint=https://ods-ssam-wdx3fi4x-ssam---training-com-ods-training-group3.cfapps.eu10-005.hana.ondemand.com&AuthorizationEndpointUrl=https://ods-ssam-wdx3fi4x-ssam---training-com-ods-training-group3.cfapps.eu10-005.hana.ondemand.com/oauth2/api/v1/authorize&RedirectUrl=https://ods-ssam-wdx3fi4x-ssam---training-com-ods-training-group3.cfapps.eu10-005.hana.ondemand.com&TokenUrl=https://ods-ssam-wdx3fi4x-ssam---training-com-ods-training-group3.cfapps.eu10-005.hana.ondemand.com/oauth2/api/v1/token"
+	},
+	"LCAP": {
+		"FullName": "",
+		"Service": [],
+		"sourceTemplate": {
+			"id": "html5moduletemplates.basicSAPUI5ApplicationProjectModule",
+			"version": "1.40.12"
+		}
+	},
+	"Build": {
+		"SourceMap": true,
+		"TSTarget": "es6",
+		"WMF": true
+	}
+}
